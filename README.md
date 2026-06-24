@@ -60,9 +60,9 @@ Hey there! I'm a passionate **Full Stack Developer** currently on an exciting  .
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyanshsinghpurawatr&show_icons=true&theme=radical&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=priyanshsinghpurawat&show_icons=true&theme=radical&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshsinghpurawatr&theme=radical&hide_border=true&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=priyanshsinghpurawat&theme=radical&hide_border=true&layout=compact)
 
 </div>
 
@@ -72,7 +72,7 @@ Hey there! I'm a passionate **Full Stack Developer** currently on an exciting  .
 
 <div align="center">
 
-### 🛍️ [Portfolio Showcase - Full Stack E-Commerce](https://github.com/priyanshsinghpurawatr/portfolio-showcase)
+### 🛍️ [Portfolio Showcase - Full Stack E-Commerce](https://github.com/priyanshsinghpurawat/portfolio-showcase)
 A complete full-stack e-commerce platform with React frontend, Node.js backend, MongoDB database, JWT authentication, and Stripe payment integration.
 
 **Tech:** React • Node.js • MongoDB • Stripe • Docker • Tailwind CSS
